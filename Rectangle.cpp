@@ -1,0 +1,10 @@
+#include "Rectangle.h"
+#include <iostream>
+
+void SQUARE::Size() {
+	answer = width * height;
+}
+
+void SQUARE::Draw() {
+	printf("íZå`ÇÃñ êœÅF%d\n", answer);
+}
